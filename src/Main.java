@@ -3,6 +3,6 @@
 void main() {
     //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
     // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
-    IO.println(String.format("This is a simple Java program that prints a message to the console."));
+    IO.println("Hello and welcome!");
+    IO.println("This is a simple Java program that prints a message to the console.");
 }
